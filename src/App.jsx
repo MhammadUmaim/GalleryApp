@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import axios from 'axios'
 import Card from './components/Card'
+import Navbar from './components/Navbar'
 
 const App = () => {
 
@@ -30,12 +31,13 @@ const App = () => {
 
   return (
     <div className='bg-black h-screen text-white overflow-auto flex flex-col items-center'>
+      <Navbar/>
       {/* <h1 className='text-6xl fixed'>{index}</h1> */}
       <div className="flex flex-wrap gap-10 p-15 justify-center items-center  h-[90vh] overflow-auto will-change-transform">
         {printUserData}
       </div>
 
-      <div className='flex justify-center items-center gap-8 absolute bottom-2 sm:bottom-4'>
+      <div className='flex justify-center items-center gap-8 py-5 bg-black'>
         <button
           onClick={() => {
             if (index>1) {
